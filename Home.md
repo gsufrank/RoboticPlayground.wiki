@@ -3,4 +3,5 @@ Welcome to the RobotPark wiki!
 # General info on Raspberry Pi 
 * [[How to add an external hard drive|https://www.makeuseof.com/tag/connect-hdd-raspberry-pi/]]
 * [[Raspbian OS|https://www.raspbian.org/RaspbianFAQ]]
-
+# Links
+* [[Data Camp|https://www.datacamp.com/courses/intro-to-python-for-data-science]]
