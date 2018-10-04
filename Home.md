@@ -7,3 +7,4 @@
 * [[Robotarium|https://www.robotarium.gatech.edu/]]
 * [[Data Camp|https://www.datacamp.com/courses/intro-to-python-for-data-science]]
 * [[Full Stack Python|https://www.fullstackpython.com/]]
+* [[Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi|https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi/archive/master.zip]]
