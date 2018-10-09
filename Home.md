@@ -9,3 +9,4 @@
 * [[Data Camp|https://www.datacamp.com/courses/intro-to-python-for-data-science]]
 * [[Full Stack Python|https://www.fullstackpython.com/]]
 * [[Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi|https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi/archive/master.zip]]
+* [[The Best Operating Systems for Your Raspberry Pi Projects|https://lifehacker.com/the-best-operating-systems-for-your-raspberry-pi-projec-1774669829]]
