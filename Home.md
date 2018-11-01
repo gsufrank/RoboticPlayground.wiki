@@ -11,3 +11,6 @@
 * [[Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi|https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_Raspberry_Pi/archive/master.zip]]
 * [[The Best Operating Systems for Your Raspberry Pi Projects|https://lifehacker.com/the-best-operating-systems-for-your-raspberry-pi-projec-1774669829]]
 * [[Arduino vs. Raspberry Pi|https://www.digitaltrends.com/computing/arduino-vs-raspberry-pi/]]
+* [[Create Database - Online SQL Generator|https://wtools.io/generate-sql-create-database]]
+* [[Draw.io|https://www.draw.io/]]
+* [[Derek Banas Python Tutorial|https://www.youtube.com/watch?v=N4mEzFDjqtA]]
