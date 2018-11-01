@@ -17,3 +17,4 @@
 * [[Create Database - Online SQL Generator|https://wtools.io/generate-sql-create-database]]
 * [[Draw.io|https://www.draw.io/]]
 * [[Derek Banas Python Tutorial|https://www.youtube.com/watch?v=N4mEzFDjqtA]]
+[[Online Python IDE w/ examples|https://repl.it/repls/DeepGrubbyUtility]]
