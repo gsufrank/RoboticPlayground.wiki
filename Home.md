@@ -2,7 +2,7 @@
 
 ##  Web-Students Site Links
 * [[Jacob's Web-Students|http://web-students.armstrong.edu/~jy03103/hp.html]]
-* [[Frank's Web-Students|http://web-students.armstrong.edu/~fm01789/index.html]]
+* [[Frank's Web-Students|http://web-students.armstrong.edu/~fm01789/RobotPark/index.html]]
 ## General info on Raspberry Pi 
 * [[How to add an external hard drive|https://www.makeuseof.com/tag/connect-hdd-raspberry-pi/]]
 * [[Raspbian OS|https://www.raspbian.org/RaspbianFAQ]]
